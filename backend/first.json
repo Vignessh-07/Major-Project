@@ -1,0 +1,68 @@
+{
+  "products": {
+    "apples": {
+      "current_qty": 20,
+      "history": [
+        {
+          "timestamp": "2025-11-26 23:09:37",
+          "change": 10
+        },
+        {
+          "timestamp": "2025-11-26 23:10:42",
+          "change": -5
+        },
+        {
+          "timestamp": "2025-11-26 23:13:04",
+          "change": 10
+        },
+        {
+          "timestamp": "2025-12-29 22:43:01",
+          "change": -10
+        },
+        {
+          "timestamp": "2025-12-29 22:44:18",
+          "change": 15
+        }
+      ]
+    },
+    "pen": {
+      "current_qty": 18,
+      "history": [
+        {
+          "timestamp": "2025-11-26 23:16:11",
+          "change": 1
+        },
+        {
+          "timestamp": "2025-11-26 23:17:20",
+          "change": 17
+        }
+      ]
+    },
+    "laptops": {
+      "current_qty": 3,
+      "history": [
+        {
+          "timestamp": "2025-11-27 18:16:54",
+          "change": 10
+        },
+        {
+          "timestamp": "2025-11-27 18:20:27",
+          "change": -5
+        },
+        {
+          "timestamp": "2025-12-29 22:46:09",
+          "change": -2
+        }
+      ]
+    },
+    "samsung_mobile_phone": {
+      "current_qty": 10,
+      "history": [
+        {
+          "timestamp": "2025-11-27 19:23:00",
+          "change": 10
+        }
+      ]
+    }
+  }
+}

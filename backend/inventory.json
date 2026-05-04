@@ -1,0 +1,113 @@
+{
+  "products": {
+    "rice_packets": {
+      "current_qty": 44,
+      "history": [
+        { "timestamp": "2026-01-17 10:55:40", "change": 4 },
+        { "timestamp": "2026-02-15 21:36:51", "change": 20 },
+        { "timestamp": "2026-02-15 22:22:25", "change": 20 },
+        { "timestamp": "2026-03-01 09:15:10", "change": -5 },
+        { "timestamp": "2026-03-05 18:20:33", "change": 10 }
+      ]
+    },
+    "wheat": {
+      "current_qty": 5,
+      "history": [
+        { "timestamp": "2026-01-17 10:56:02", "change": 4 },
+        { "timestamp": "2026-01-17 11:37:46", "change": 4 },
+        { "timestamp": "2026-01-17 11:38:53", "change": -3 },
+        { "timestamp": "2026-02-20 12:10:11", "change": -2 },
+        { "timestamp": "2026-03-02 14:55:22", "change": 6 }
+      ]
+    },
+    "milk_bottles": {
+      "current_qty": 10,
+      "history": [
+        { "timestamp": "2026-02-15 22:21:44", "change": 5 },
+        { "timestamp": "2026-02-15 22:55:18", "change": 5 },
+        { "timestamp": "2026-03-03 11:45:00", "change": -3 },
+        { "timestamp": "2026-03-06 16:22:10", "change": 4 }
+      ]
+    },
+    "horlicks": {
+      "current_qty": 10,
+      "history": [
+        { "timestamp": "2026-02-15 22:58:18", "change": 10 },
+        { "timestamp": "2026-03-04 10:10:10", "change": -2 }
+      ]
+    },
+
+    "oil_cans": {
+      "current_qty": 25,
+      "history": [
+        { "timestamp": "2026-02-10 08:30:00", "change": 10 },
+        { "timestamp": "2026-02-18 13:45:21", "change": 5 },
+        { "timestamp": "2026-03-01 17:00:00", "change": 10 }
+      ]
+    },
+    "biscuits": {
+      "current_qty": 60,
+      "history": [
+        { "timestamp": "2026-02-12 09:00:00", "change": 30 },
+        { "timestamp": "2026-02-25 15:30:00", "change": 30 },
+        { "timestamp": "2026-03-06 12:00:00", "change": -10 }
+      ]
+    },
+    "soft_drinks": {
+      "current_qty": 35,
+      "history": [
+        { "timestamp": "2026-02-14 11:11:11", "change": 20 },
+        { "timestamp": "2026-02-28 19:20:20", "change": 15 }
+      ]
+    },
+    "maggi": {
+      "current_qty": 80,
+      "history": [
+        { "timestamp": "2026-02-16 10:10:10", "change": 50 },
+        { "timestamp": "2026-02-27 18:18:18", "change": 30 }
+      ]
+    },
+    "tea_powder": {
+      "current_qty": 18,
+      "history": [
+        { "timestamp": "2026-02-11 07:45:00", "change": 10 },
+        { "timestamp": "2026-03-03 09:25:00", "change": 8 }
+      ]
+    },
+    "coffee_powder": {
+      "current_qty": 12,
+      "history": [
+        { "timestamp": "2026-02-13 14:00:00", "change": 6 },
+        { "timestamp": "2026-03-05 17:40:00", "change": 6 }
+      ]
+    },
+    "sugar": {
+      "current_qty": 50,
+      "history": [
+        { "timestamp": "2026-02-09 08:00:00", "change": 25 },
+        { "timestamp": "2026-02-26 16:00:00", "change": 25 }
+      ]
+    },
+    "salt": {
+      "current_qty": 40,
+      "history": [
+        { "timestamp": "2026-02-08 10:00:00", "change": 20 },
+        { "timestamp": "2026-03-02 12:00:00", "change": 20 }
+      ]
+    },
+    "toothpaste": {
+      "current_qty": 22,
+      "history": [
+        { "timestamp": "2026-02-21 09:00:00", "change": 10 },
+        { "timestamp": "2026-03-06 13:30:00", "change": 12 }
+      ]
+    },
+    "shampoo": {
+      "current_qty": 15,
+      "history": [
+        { "timestamp": "2026-02-19 11:20:00", "change": 5 },
+        { "timestamp": "2026-03-04 15:45:00", "change": 10 }
+      ]
+    }
+  }
+}
